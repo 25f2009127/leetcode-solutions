@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 4 | 0 | 0 |
+| 5 | 5 | 0 | 0 |
 
 ## Activity
 
@@ -16,22 +16,24 @@ Contains topicwise list of solved problems.
 | Date | Problems |
 | --- | ---: |
 | 2026-10-21 | 1 |
-| 2026-12-05 | 3 |
+| 2026-12-05 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 100% |
-| Two Pointers | 2 | 50% |
-| String | 1 | 25% |
-| Trie | 1 | 25% |
+| Array | 5 | 100% |
+| Two Pointers | 2 | 40% |
+| Binary Search | 1 | 20% |
+| String | 1 | 20% |
+| Trie | 1 | 20% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 4 |
+| [Array](Topics/array/) | 5 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
 | [String](Topics/string/) | 1 |
 | [Trie](Topics/trie/) | 1 |
