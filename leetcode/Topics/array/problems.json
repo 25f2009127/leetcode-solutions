@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T14:20:51.338Z",
+  "updatedAt": "2026-12-05T14:28:59.440Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "leetcode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "36884268566b4fdc735634e7bce7ac49ff6b2658",
           "lastSyncedAt": "2026-12-05T14:20:51.338Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "leetcode/0027-remove-element/",
+      "readmePath": "leetcode/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "leetcode/0027-remove-element/0027-remove-element.py",
+          "sha": "529fce49b319b7df9d928a42d6581e3e48b77a5c",
+          "lastSyncedAt": "2026-12-05T14:28:59.440Z"
         }
       ]
     }
