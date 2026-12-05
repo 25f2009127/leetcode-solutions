@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-10-21T07:56:11.187Z",
+  "updatedAt": "2026-12-05T13:48:06.430Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "leetcode/0001-two-sum/0001-two-sum.py",
           "sha": "c7ae8f1b453f2931acfcb25af618ee9adcc0ab86",
           "lastSyncedAt": "2026-10-21T07:56:11.187Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "leetcode/0014-longest-common-prefix/",
+      "readmePath": "leetcode/0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0014-longest-common-prefix.py",
+          "path": "leetcode/0014-longest-common-prefix/0014-longest-common-prefix.py",
+          "sha": "5bab3e6fa0de6e933266063565c45005b0a07d9d",
+          "lastSyncedAt": "2026-12-05T13:48:06.430Z"
         }
       ]
     }
