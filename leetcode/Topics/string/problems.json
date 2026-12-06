@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T13:48:06.430Z",
+  "updatedAt": "2026-12-06T15:31:53.480Z",
   "problems": [
     {
       "frontendId": "14",
@@ -24,6 +24,26 @@
           "path": "leetcode/0014-longest-common-prefix/0014-longest-common-prefix.py",
           "sha": "5bab3e6fa0de6e933266063565c45005b0a07d9d",
           "lastSyncedAt": "2026-12-05T13:48:06.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "leetcode/0344-reverse-string/",
+      "readmePath": "leetcode/0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0344-reverse-string.py",
+          "path": "leetcode/0344-reverse-string/0344-reverse-string.py",
+          "sha": "5a1a840bae3379b30749846115e890386c999567",
+          "lastSyncedAt": "2026-12-06T15:31:53.480Z"
         }
       ]
     }
