@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 9 | 0 | 0 |
+| 10 | 10 | 0 | 0 |
 
 ## Activity
 
@@ -18,31 +18,31 @@ Contains topicwise list of solved problems.
 | 2026-10-21 | 1 |
 | 2026-12-05 | 4 |
 | 2026-12-06 | 3 |
-| 2026-12-07 | 1 |
+| 2026-12-07 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 89% |
-| Two Pointers | 3 | 33% |
-| Sorting | 2 | 22% |
-| String | 2 | 22% |
-| Binary Search | 1 | 11% |
-| Hash Table | 1 | 11% |
-| Heap (Priority Queue) | 1 | 11% |
-| Trie | 1 | 11% |
+| Array | 9 | 90% |
+| Two Pointers | 4 | 40% |
+| Sorting | 3 | 30% |
+| Binary Search | 2 | 20% |
+| Hash Table | 2 | 20% |
+| String | 2 | 20% |
+| Heap (Priority Queue) | 1 | 10% |
+| Trie | 1 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
-| [Binary Search](Topics/binary-search/) | 1 |
-| [Hash Table](Topics/hash-table/) | 2 |
+| [Array](Topics/array/) | 9 |
+| [Binary Search](Topics/binary-search/) | 2 |
+| [Hash Table](Topics/hash-table/) | 3 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
-| [Sorting](Topics/sorting/) | 2 |
+| [Sorting](Topics/sorting/) | 3 |
 | [String](Topics/string/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->
