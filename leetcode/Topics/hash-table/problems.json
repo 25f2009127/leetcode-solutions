@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-10-21T07:55:28.232Z",
+  "updatedAt": "2026-12-07T16:14:35.702Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "leetcode/0001-two-sum/0001-two-sum.py",
           "sha": "c7ae8f1b453f2931acfcb25af618ee9adcc0ab86",
           "lastSyncedAt": "2026-10-21T07:55:28.232Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "leetcode/0217-contains-duplicate/",
+      "readmePath": "leetcode/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "leetcode/0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "cb51d06b8d5f21a6a84ab2a1cfaedf2f7da998b9",
+          "lastSyncedAt": "2026-12-07T16:14:35.702Z"
         }
       ]
     }
