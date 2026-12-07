@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-07T16:24:25.912Z",
+  "updatedAt": "2026-12-07T16:32:42.527Z",
   "problems": [
     {
       "frontendId": "217",
@@ -43,7 +43,7 @@
           "filename": "0349-intersection-of-two-arrays.py",
           "path": "leetcode/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "c0887004276d904b71f8fc6b77ca46b377813563",
-          "lastSyncedAt": "2026-12-07T16:24:25.912Z"
+          "lastSyncedAt": "2026-12-07T16:32:42.527Z"
         }
       ]
     },
