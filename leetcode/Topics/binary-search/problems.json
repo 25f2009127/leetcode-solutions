@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-05T15:48:57.137Z",
+  "updatedAt": "2026-12-07T16:24:25.912Z",
   "problems": [
     {
       "frontendId": "35",
@@ -24,6 +24,26 @@
           "path": "leetcode/0035-search-insert-position/0035-search-insert-position.py",
           "sha": "a042c62cae40a131b23e04d05ef620eae9b294dd",
           "lastSyncedAt": "2026-12-05T15:48:57.137Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "leetcode/0349-intersection-of-two-arrays/",
+      "readmePath": "leetcode/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "leetcode/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "c0887004276d904b71f8fc6b77ca46b377813563",
+          "lastSyncedAt": "2026-12-07T16:24:25.912Z"
         }
       ]
     }
