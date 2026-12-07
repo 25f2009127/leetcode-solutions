@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-06T16:28:33.205Z",
+  "updatedAt": "2026-12-07T16:14:35.702Z",
   "problems": [
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "leetcode/0217-contains-duplicate/",
+      "readmePath": "leetcode/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "leetcode/0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "cb51d06b8d5f21a6a84ab2a1cfaedf2f7da998b9",
+          "lastSyncedAt": "2026-12-07T16:14:35.702Z"
+        }
+      ]
+    },
     {
       "frontendId": "1464",
       "title": "Maximum Product of Two Elements in an Array",
