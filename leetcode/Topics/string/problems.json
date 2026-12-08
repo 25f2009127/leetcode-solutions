@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T16:51:00.896Z",
+  "updatedAt": "2026-12-08T17:31:18.460Z",
   "problems": [
     {
       "frontendId": "14",
@@ -24,6 +24,26 @@
           "path": "leetcode/0014-longest-common-prefix/0014-longest-common-prefix.py",
           "sha": "5bab3e6fa0de6e933266063565c45005b0a07d9d",
           "lastSyncedAt": "2026-12-05T13:48:06.430Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "leetcode/0242-valid-anagram/",
+      "readmePath": "leetcode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0242-valid-anagram.py",
+          "path": "leetcode/0242-valid-anagram/0242-valid-anagram.py",
+          "sha": "25d9c62ebf0577afc51d10a4241d9a47a8bd6745",
+          "lastSyncedAt": "2026-12-08T17:31:18.460Z"
         }
       ]
     },
