@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-08T17:31:18.460Z",
+  "updatedAt": "2026-12-10T15:52:54.990Z",
   "problems": [
     {
       "frontendId": "217",
@@ -64,6 +64,26 @@
           "path": "leetcode/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "c0887004276d904b71f8fc6b77ca46b377813563",
           "lastSyncedAt": "2026-12-07T16:47:38.301Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "350",
+      "title": "Intersection of Two Arrays II",
+      "slug": "intersection-of-two-arrays-ii",
+      "problemName": "0350-intersection-of-two-arrays-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays-ii/",
+      "folderPath": "leetcode/0350-intersection-of-two-arrays-ii/",
+      "readmePath": "leetcode/0350-intersection-of-two-arrays-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0350-intersection-of-two-arrays-ii.py",
+          "path": "leetcode/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.py",
+          "sha": "b2c036055430c109f62e71865e78c04a9cf655d2",
+          "lastSyncedAt": "2026-12-10T15:52:54.990Z"
         }
       ]
     },
