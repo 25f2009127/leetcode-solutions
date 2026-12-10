@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "counting",
+    "name": "Counting",
+    "tagId": "61062"
+  },
+  "updatedAt": "2026-12-10T15:29:23.809Z",
+  "problems": [
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "leetcode/0383-ransom-note/",
+      "readmePath": "leetcode/0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0383-ransom-note.py",
+          "path": "leetcode/0383-ransom-note/0383-ransom-note.py",
+          "sha": "d190c7467bc9bd709138e58afbeb5d99b7a2715a",
+          "lastSyncedAt": "2026-12-10T15:29:23.809Z"
+        }
+      ]
+    }
+  ]
+}
