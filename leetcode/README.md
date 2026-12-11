@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 16 | 16 | 0 | 0 |
+| 17 | 17 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 6 |
+| 2 days | 4 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -21,18 +21,19 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 3 |
 | 2026-12-08 | 1 |
 | 2026-12-10 | 4 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 75% |
-| Hash Table | 7 | 44% |
-| Sorting | 6 | 38% |
-| Two Pointers | 6 | 38% |
-| String | 4 | 25% |
-| Binary Search | 3 | 19% |
-| Counting | 2 | 13% |
+| Array | 12 | 71% |
+| Hash Table | 7 | 41% |
+| Two Pointers | 7 | 41% |
+| Sorting | 6 | 35% |
+| String | 5 | 29% |
+| Binary Search | 3 | 18% |
+| Counting | 2 | 12% |
 | Bit Manipulation | 1 | 6% |
 | Boyer–Moore Majority Vote Algorithm | 1 | 6% |
 | Divide and Conquer | 1 | 6% |
@@ -52,7 +53,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Math](Topics/math/) | 1 |
 | [Sorting](Topics/sorting/) | 6 |
-| [String](Topics/string/) | 4 |
+| [String](Topics/string/) | 5 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
