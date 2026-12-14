@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 20 | 19 | 1 | 0 |
+| 21 | 19 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 4 days | 8 |
+| 1 days | 4 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,27 +23,28 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 4 |
 | 2026-12-11 | 3 |
 | 2026-12-12 | 1 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 15 | 75% |
-| Hash Table | 8 | 40% |
-| Sorting | 8 | 40% |
-| Two Pointers | 8 | 40% |
-| String | 6 | 30% |
-| Binary Search | 3 | 15% |
+| Array | 16 | 76% |
+| Two Pointers | 9 | 43% |
+| Hash Table | 8 | 38% |
+| Sorting | 8 | 38% |
+| String | 6 | 29% |
+| Binary Search | 3 | 14% |
 | Counting | 2 | 10% |
+| Math | 2 | 10% |
 | Bit Manipulation | 1 | 5% |
 | Boyer–Moore Majority Vote Algorithm | 1 | 5% |
-| Divide and Conquer | 1 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
+| [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -53,9 +54,9 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [Sorting](Topics/sorting/) | 8 |
 | [String](Topics/string/) | 6 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 8 |
+| [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
