@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T15:31:04.794Z",
+  "updatedAt": "2026-12-17T16:10:52.313Z",
   "problems": [
     {
       "frontendId": "1",
@@ -243,7 +243,7 @@
           "filename": "0209-minimum-size-subarray-sum.py",
           "path": "leetcode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
           "sha": "ec357fc03e0b00679646fb89a72186e23525a558",
-          "lastSyncedAt": "2026-12-17T15:31:04.794Z"
+          "lastSyncedAt": "2026-12-17T16:10:52.313Z"
         }
       ]
     },
