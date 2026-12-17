@@ -5,8 +5,28 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-17T11:18:58.520Z",
+  "updatedAt": "2026-12-17T15:31:04.794Z",
   "problems": [
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "leetcode/0209-minimum-size-subarray-sum/",
+      "readmePath": "leetcode/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0209-minimum-size-subarray-sum.py",
+          "path": "leetcode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
+          "sha": "ec357fc03e0b00679646fb89a72186e23525a558",
+          "lastSyncedAt": "2026-12-17T15:31:04.794Z"
+        }
+      ]
+    },
     {
       "frontendId": "643",
       "title": "Maximum Average Subarray I",
