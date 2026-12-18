@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T11:27:16.364Z",
+  "updatedAt": "2026-12-18T11:48:26.339Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "leetcode/0027-remove-element/0027-remove-element.py",
           "sha": "529fce49b319b7df9d928a42d6581e3e48b77a5c",
           "lastSyncedAt": "2026-12-05T14:28:59.440Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "34",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "problemName": "0034-find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+      "folderPath": "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/",
+      "readmePath": "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0034-find-first-and-last-position-of-element-in-sorted-array.py",
+          "path": "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.py",
+          "sha": "e2fc8a73b7cf5e47d660ca59ac638c1967e98592",
+          "lastSyncedAt": "2026-12-18T11:48:26.339Z"
         }
       ]
     },
