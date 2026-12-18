@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T16:12:56.205Z",
+  "updatedAt": "2026-12-18T10:40:46.403Z",
   "problems": [
     {
       "frontendId": "1",
@@ -384,6 +384,26 @@
           "path": "leetcode/1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.py",
           "sha": "091a1a09dbbf5cfa1600a42071f6be72777021c7",
           "lastSyncedAt": "2026-12-06T16:28:33.205Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "leetcode/1480-running-sum-of-1d-array/",
+      "readmePath": "leetcode/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1480-running-sum-of-1d-array.py",
+          "path": "leetcode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
+          "sha": "1019d95c8a9885076af737ba3a3d88a1bf785aba",
+          "lastSyncedAt": "2026-12-18T10:40:46.403Z"
         }
       ]
     }
