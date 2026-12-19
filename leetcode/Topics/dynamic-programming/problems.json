@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-12T15:34:39.585Z",
+  "updatedAt": "2026-12-19T11:23:53.132Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "leetcode/0053-maximum-subarray/",
+      "readmePath": "leetcode/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0053-maximum-subarray.py",
+          "path": "leetcode/0053-maximum-subarray/0053-maximum-subarray.py",
+          "sha": "cf7d6db342ffb81faf0a00e82a9ba1674065115c",
+          "lastSyncedAt": "2026-12-19T11:23:53.132Z"
+        }
+      ]
+    },
     {
       "frontendId": "121",
       "title": "Best Time to Buy and Sell Stock",
