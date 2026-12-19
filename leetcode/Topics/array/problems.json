@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T11:48:26.339Z",
+  "updatedAt": "2026-12-19T11:06:31.350Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "leetcode/0027-remove-element/0027-remove-element.py",
           "sha": "529fce49b319b7df9d928a42d6581e3e48b77a5c",
           "lastSyncedAt": "2026-12-05T14:28:59.440Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "problemName": "0033-search-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "folderPath": "leetcode/0033-search-in-rotated-sorted-array/",
+      "readmePath": "leetcode/0033-search-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0033-search-in-rotated-sorted-array.py",
+          "path": "leetcode/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.py",
+          "sha": "1b57bb087f56f92db095212c0360d8f1774226c4",
+          "lastSyncedAt": "2026-12-19T11:06:31.350Z"
         }
       ]
     },
