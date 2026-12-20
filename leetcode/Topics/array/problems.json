@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T11:23:53.132Z",
+  "updatedAt": "2026-12-20T13:47:47.498Z",
   "problems": [
     {
       "frontendId": "1",
@@ -404,6 +404,26 @@
           "path": "leetcode/0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.py",
           "sha": "b2c036055430c109f62e71865e78c04a9cf655d2",
           "lastSyncedAt": "2026-12-10T15:52:54.990Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "problemName": "0560-subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "folderPath": "leetcode/0560-subarray-sum-equals-k/",
+      "readmePath": "leetcode/0560-subarray-sum-equals-k/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0560-subarray-sum-equals-k.py",
+          "path": "leetcode/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.py",
+          "sha": "2dd19247db5740ddf2c9ee002cf62f8d2da0e0ef",
+          "lastSyncedAt": "2026-12-20T13:47:47.498Z"
         }
       ]
     },
