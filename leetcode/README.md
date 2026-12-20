@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 24 | 7 | 0 |
+| 32 | 24 | 8 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 4 days | 12 |
+| 4 days | 4 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,19 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 3 |
 | 2026-12-18 | 5 |
 | 2026-12-19 | 2 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 81% |
-| Two Pointers | 10 | 32% |
-| Hash Table | 9 | 29% |
-| Sorting | 8 | 26% |
-| Binary Search | 7 | 23% |
-| String | 7 | 23% |
-| Prefix Sum | 3 | 10% |
-| Sliding Window | 3 | 10% |
+| Array | 26 | 81% |
+| Hash Table | 10 | 31% |
+| Two Pointers | 10 | 31% |
+| Sorting | 8 | 25% |
+| Binary Search | 7 | 22% |
+| String | 7 | 22% |
+| Prefix Sum | 4 | 13% |
+| Sliding Window | 3 | 9% |
 | Counting | 2 | 6% |
 | Divide and Conquer | 2 | 6% |
 
@@ -47,7 +48,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 25 |
+| [Array](Topics/array/) | 26 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -56,10 +57,10 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
-| [Hash Table](Topics/hash-table/) | 10 |
+| [Hash Table](Topics/hash-table/) | 11 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Math](Topics/math/) | 2 |
-| [Prefix Sum](Topics/prefix-sum/) | 3 |
+| [Prefix Sum](Topics/prefix-sum/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 8 |
 | [String](Topics/string/) | 7 |
