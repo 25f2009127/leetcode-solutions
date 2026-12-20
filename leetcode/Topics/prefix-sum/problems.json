@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-20T13:47:47.498Z",
+  "updatedAt": "2026-12-20T14:52:48.593Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "leetcode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
           "sha": "ec357fc03e0b00679646fb89a72186e23525a558",
           "lastSyncedAt": "2026-12-17T16:10:52.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "leetcode/0238-product-of-array-except-self/",
+      "readmePath": "leetcode/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0238-product-of-array-except-self.py",
+          "path": "leetcode/0238-product-of-array-except-self/0238-product-of-array-except-self.py",
+          "sha": "d31ea9c26ecac671d50fdfac9428c54eccee480e",
+          "lastSyncedAt": "2026-12-20T14:52:48.593Z"
         }
       ]
     },
