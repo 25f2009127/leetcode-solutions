@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-18T10:00:54.288Z",
+  "updatedAt": "2026-12-20T13:47:47.498Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "leetcode/0383-ransom-note/0383-ransom-note.py",
           "sha": "d190c7467bc9bd709138e58afbeb5d99b7a2715a",
           "lastSyncedAt": "2026-12-10T15:29:23.809Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "problemName": "0560-subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "folderPath": "leetcode/0560-subarray-sum-equals-k/",
+      "readmePath": "leetcode/0560-subarray-sum-equals-k/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0560-subarray-sum-equals-k.py",
+          "path": "leetcode/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.py",
+          "sha": "2dd19247db5740ddf2c9ee002cf62f8d2da0e0ef",
+          "lastSyncedAt": "2026-12-20T13:47:47.498Z"
         }
       ]
     }
