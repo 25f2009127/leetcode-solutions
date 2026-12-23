@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T16:59:07.810Z",
+  "updatedAt": "2026-12-23T17:17:52.881Z",
   "problems": [
     {
       "frontendId": "1",
@@ -284,6 +284,26 @@
           "path": "leetcode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.py",
           "sha": "c652e3ed2799e816ff33bc00b069051edd49a23e",
           "lastSyncedAt": "2026-12-23T16:59:07.810Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "162",
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "problemName": "0162-find-peak-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
+      "folderPath": "leetcode/0162-find-peak-element/",
+      "readmePath": "leetcode/0162-find-peak-element/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0162-find-peak-element.py",
+          "path": "leetcode/0162-find-peak-element/0162-find-peak-element.py",
+          "sha": "424e3fa27da780a11f7bc9a0dca4293a2f740252",
+          "lastSyncedAt": "2026-12-23T17:17:52.881Z"
         }
       ]
     },
