@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 35 | 24 | 11 | 0 |
+| 36 | 24 | 12 | 0 |
 
 ## Activity
 
@@ -28,29 +28,29 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 5 |
 | 2026-12-19 | 2 |
 | 2026-12-20 | 3 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 29 | 83% |
-| Hash Table | 10 | 29% |
-| Two Pointers | 10 | 29% |
-| Binary Search | 8 | 23% |
-| Sorting | 8 | 23% |
-| String | 7 | 20% |
+| Array | 30 | 83% |
+| Hash Table | 10 | 28% |
+| Two Pointers | 10 | 28% |
+| Binary Search | 9 | 25% |
+| Sorting | 8 | 22% |
+| String | 7 | 19% |
 | Prefix Sum | 5 | 14% |
-| Dynamic Programming | 3 | 9% |
-| Sliding Window | 3 | 9% |
+| Dynamic Programming | 3 | 8% |
+| Sliding Window | 3 | 8% |
 | Counting | 2 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 29 |
-| [Binary Search](Topics/binary-search/) | 8 |
+| [Array](Topics/array/) | 30 |
+| [Binary Search](Topics/binary-search/) | 9 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 2 |
