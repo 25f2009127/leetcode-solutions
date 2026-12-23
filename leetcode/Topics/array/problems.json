@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T18:25:51.519Z",
+  "updatedAt": "2026-12-23T16:41:57.403Z",
   "problems": [
     {
       "frontendId": "1",
@@ -463,7 +463,7 @@
           "filename": "0560-subarray-sum-equals-k.py",
           "path": "leetcode/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.py",
           "sha": "2dd19247db5740ddf2c9ee002cf62f8d2da0e0ef",
-          "lastSyncedAt": "2026-12-22T18:25:51.519Z"
+          "lastSyncedAt": "2026-12-23T16:41:57.403Z"
         }
       ]
     },
