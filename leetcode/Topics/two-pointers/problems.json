@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-24T10:03:04.957Z",
+  "updatedAt": "2026-12-24T10:03:26.052Z",
   "problems": [
     {
       "frontendId": "26",
@@ -83,7 +83,7 @@
           "filename": "0125-valid-palindrome.py",
           "path": "leetcode/0125-valid-palindrome/0125-valid-palindrome.py",
           "sha": "8a66e9e03c8cc9383efe1144700a3b7cf3387683",
-          "lastSyncedAt": "2026-12-11T16:09:57.836Z"
+          "lastSyncedAt": "2026-12-24T10:03:26.052Z"
         }
       ]
     },
