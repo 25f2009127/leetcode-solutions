@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T10:02:20.021Z",
+  "updatedAt": "2026-12-24T10:02:25.198Z",
   "problems": [
     {
       "frontendId": "1",
@@ -463,7 +463,7 @@
           "filename": "0303-range-sum-query-immutable.py",
           "path": "leetcode/0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
           "sha": "281dbd8a6563b09447ed6610759a8ffba940ec69",
-          "lastSyncedAt": "2026-12-18T10:57:02.242Z"
+          "lastSyncedAt": "2026-12-24T10:02:25.198Z"
         }
       ]
     },
