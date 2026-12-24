@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T10:04:49.352Z",
+  "updatedAt": "2026-12-24T10:04:56.721Z",
   "problems": [
     {
       "frontendId": "1",
@@ -83,7 +83,7 @@
           "filename": "0027-remove-element.py",
           "path": "leetcode/0027-remove-element/0027-remove-element.py",
           "sha": "529fce49b319b7df9d928a42d6581e3e48b77a5c",
-          "lastSyncedAt": "2026-12-05T14:28:59.440Z"
+          "lastSyncedAt": "2026-12-24T10:04:56.721Z"
         }
       ]
     },
