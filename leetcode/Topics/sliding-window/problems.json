@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-24T10:02:51.999Z",
+  "updatedAt": "2026-12-24T10:02:56.547Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0209-minimum-size-subarray-sum.py",
           "path": "leetcode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
           "sha": "ec357fc03e0b00679646fb89a72186e23525a558",
-          "lastSyncedAt": "2026-12-17T16:10:52.313Z"
+          "lastSyncedAt": "2026-12-24T10:02:56.547Z"
         }
       ]
     },
