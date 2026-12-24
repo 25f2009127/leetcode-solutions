@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-24T10:04:28.985Z",
+  "updatedAt": "2026-12-24T10:43:53.493Z",
   "problems": [
     {
       "frontendId": "33",
@@ -184,6 +184,26 @@
           "path": "leetcode/0704-binary-search/0704-binary-search.py",
           "sha": "83c9525053d8ae880768b70d3dd1bd017d1254fc",
           "lastSyncedAt": "2026-12-24T10:02:14.703Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "leetcode/1004-max-consecutive-ones-iii/",
+      "readmePath": "leetcode/1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1004-max-consecutive-ones-iii.py",
+          "path": "leetcode/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.py",
+          "sha": "8d4a99bc5a7babb72e3d9e643d0794e01861c03b",
+          "lastSyncedAt": "2026-12-24T10:43:53.493Z"
         }
       ]
     }
