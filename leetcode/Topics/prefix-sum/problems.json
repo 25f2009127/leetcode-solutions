@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-24T10:02:56.547Z",
+  "updatedAt": "2026-12-24T10:43:53.493Z",
   "problems": [
     {
       "frontendId": "209",
@@ -84,6 +84,26 @@
           "path": "leetcode/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.py",
           "sha": "2dd19247db5740ddf2c9ee002cf62f8d2da0e0ef",
           "lastSyncedAt": "2026-12-24T10:01:30.437Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "leetcode/1004-max-consecutive-ones-iii/",
+      "readmePath": "leetcode/1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1004-max-consecutive-ones-iii.py",
+          "path": "leetcode/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.py",
+          "sha": "8d4a99bc5a7babb72e3d9e643d0794e01861c03b",
+          "lastSyncedAt": "2026-12-24T10:43:53.493Z"
         }
       ]
     },
