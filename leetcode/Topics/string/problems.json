@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-24T10:04:24.811Z",
+  "updatedAt": "2026-12-24T10:05:05.783Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0014-longest-common-prefix.py",
           "path": "leetcode/0014-longest-common-prefix/0014-longest-common-prefix.py",
           "sha": "5bab3e6fa0de6e933266063565c45005b0a07d9d",
-          "lastSyncedAt": "2026-12-05T13:48:06.430Z"
+          "lastSyncedAt": "2026-12-24T10:05:05.783Z"
         }
       ]
     },
