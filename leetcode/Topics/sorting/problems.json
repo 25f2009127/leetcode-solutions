@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T10:03:50.436Z",
+  "updatedAt": "2026-12-24T10:04:08.492Z",
   "problems": [
     {
       "frontendId": "49",
@@ -103,7 +103,7 @@
           "filename": "0242-valid-anagram.py",
           "path": "leetcode/0242-valid-anagram/0242-valid-anagram.py",
           "sha": "25d9c62ebf0577afc51d10a4241d9a47a8bd6745",
-          "lastSyncedAt": "2026-12-08T17:31:18.460Z"
+          "lastSyncedAt": "2026-12-24T10:04:08.492Z"
         }
       ]
     },
