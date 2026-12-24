@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-13T15:31:35.155Z",
+  "updatedAt": "2026-12-24T10:03:04.957Z",
   "problems": [
     {
       "frontendId": "49",
@@ -43,7 +43,7 @@
           "filename": "0088-merge-sorted-array.py",
           "path": "leetcode/0088-merge-sorted-array/0088-merge-sorted-array.py",
           "sha": "162061b1c24e4341a18322ddac7a1b6377c24a03",
-          "lastSyncedAt": "2026-12-13T15:31:35.155Z"
+          "lastSyncedAt": "2026-12-24T10:03:04.957Z"
         }
       ]
     },
