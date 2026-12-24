@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T16:41:57.403Z",
+  "updatedAt": "2026-12-24T10:01:04.958Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "leetcode/0049-group-anagrams/0049-group-anagrams.py",
           "sha": "8f44f7ec88a2b6efadec33ebe892c47d29b0d826",
           "lastSyncedAt": "2026-12-12T15:26:04.004Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "leetcode/0128-longest-consecutive-sequence/",
+      "readmePath": "leetcode/0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0128-longest-consecutive-sequence.py",
+          "path": "leetcode/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.py",
+          "sha": "f7a701313073a6d1c1e6945455cc6271d5061db9",
+          "lastSyncedAt": "2026-12-24T10:01:04.958Z"
         }
       ]
     },
