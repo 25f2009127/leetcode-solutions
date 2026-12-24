@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-24T10:01:30.437Z",
+  "updatedAt": "2026-12-24T10:02:37.820Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0003-longest-substring-without-repeating-characters.py",
           "path": "leetcode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "a169d9ffab5b9cc47c6cf4f81ba9f309cbe055ba",
-          "lastSyncedAt": "2026-12-18T10:00:54.288Z"
+          "lastSyncedAt": "2026-12-24T10:02:37.820Z"
         }
       ]
     },
