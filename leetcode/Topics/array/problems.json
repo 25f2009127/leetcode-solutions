@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T10:01:18.794Z",
+  "updatedAt": "2026-12-24T10:01:24.189Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0153-find-minimum-in-rotated-sorted-array.py",
           "path": "leetcode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.py",
           "sha": "c652e3ed2799e816ff33bc00b069051edd49a23e",
-          "lastSyncedAt": "2026-12-23T16:59:07.810Z"
+          "lastSyncedAt": "2026-12-24T10:01:24.189Z"
         }
       ]
     },
