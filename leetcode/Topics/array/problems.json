@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T10:02:25.198Z",
+  "updatedAt": "2026-12-24T10:02:32.326Z",
   "problems": [
     {
       "frontendId": "1",
@@ -623,7 +623,7 @@
           "filename": "1480-running-sum-of-1d-array.py",
           "path": "leetcode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
           "sha": "1019d95c8a9885076af737ba3a3d88a1bf785aba",
-          "lastSyncedAt": "2026-12-18T10:40:46.403Z"
+          "lastSyncedAt": "2026-12-24T10:02:32.326Z"
         }
       ]
     }
